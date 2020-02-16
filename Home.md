@@ -1,5 +1,4 @@
-Welcome to the matlabVMEC wiki!
-
+This is the wiki for the matlabVMEC group of subroutines.  These subroutines help the user read, process and import data from a common set of STELLARATOR codes, the principal one being VMEC.  Below you can find the basic instructions for setting up and using these tools.  As always, the user may type `help <subroutine>` in Matlab for a full list.
 
 ***
 
