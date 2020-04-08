@@ -115,7 +115,7 @@ which classpath.txt
     
 %%  2D Contour plots (torocont)
 %   Here we'll plot |B| (modB).  First we'll map it into real space
-    modb=cfunct(theta,phi,data.bmnc,data.xm,data.xn);    % Cos Transform
+    modb=cfunct(theta,phi,data.bmnc,data.xm_nyq,data.xn_nyq);    % Cos Transform
     torocont(r,z,modb,phidex);
     xlabel('R [m]');
     ylabel('Z [m]');
@@ -163,6 +163,8 @@ which classpath.txt
     drdv=sfunct(theta,phi,data.rvmns,data.xm,data.xn);
     dzdu=cfunct(theta,phi,data.zumnc,data.xm,data.xn);
     dzdv=cfunct(theta,phi,data.zvmnc,data.xm,data.xn);
+    bu=cfunct(theta,phi,data.bsupumnc,data.xm_nyq,data.xn_nyq);
+    bv=cfunct(theta,phi,data.bsupvmnc,data.xm_nyq,data.xn_nyq);
     brho=bu.*drdu+bv.*drdv;    % Make B_R
     bphi=bv.*r;                % Make B_phi
     bz=bu.*dzdu+bv.*dzdv;      % Make B_Z
