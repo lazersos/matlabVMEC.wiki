@@ -21,15 +21,11 @@ addpath('/Users/username/src/matlabVMEC/VMEC');
 %  NETCDF Note:
 %  If the user wishes to read netCDF files (*.nc) they will need to
 %  download the java class file from the NCAR website.  Please note you'll
-%  need the netcdfALL jar package:
-%       ftp://ftp.unidata.ucar.edu/pub/netcdf-java/v4.2/netcdfAll-4.2.jar
-%  You will then need to add this file to your classpath.txt file which
-%  can be located from inside MATLAB by tying the following command at the
-%  prompt
-which classpath.txt
-%  You will then need to edit this file in your favorite text editor.
-%  Note that the file may be write protected and require administrator
-%  privledges to save changes.
+%  need the netcdfALL jar package which can now be found here:
+%       https://downloads.unidata.ucar.edu/netcdf-java/
+%  This can be added to your startup.m file with a line like:
+javaaddpath('/Users/lazerson/username/src/java/netcdfAll-5.5.2.jar');
+
 
 %%  VMECplot
 %   The VMECplot routine provides users with the ability to interactively
