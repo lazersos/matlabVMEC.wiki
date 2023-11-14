@@ -5,14 +5,16 @@ This is the wiki for the matlabVMEC group of subroutines.  These subroutines hel
 ```MATLAB
 
 %%  Installation Instructions
-%  After extracting the contents of the matlabVMECv2.5.zip file you should
-%  have a matlabVMEC directory and this file.  This file will walk you
-%  through using the matlabVMEC routines.  In order to effectively use
-%  these routines they'll need to be added to your 'path'.  
+%  This file will walk you through using the matlabVMEC routines.  In 
+%  order to effectively use these routines they'll need to be added to 
+%  your 'path'.  
 %
-%  1) Move the matlabVMEC directory to a more permanent location.
-%  2) Under the menu 'File' select 'Set path'.  Now select the matlabVMEC
-%  directory and add it to your path with subdirectories.
+%  1) Make sure you cloned the matlabVMEC repo to a permanent location.
+%  2) The easiest way to setup access to these files is to use the 
+%     addpath command and place the command in your startup.m file.
+%     you can find this file by the 'which startup.m' command.
+%  3) Add each sudirectory like so:
+addpath('/Users/username/src/matlabVMEC/VMEC');
 %
 %  Now the matlabVMEC routines can be called from any working directory.
 %
